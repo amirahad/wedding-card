@@ -7,16 +7,16 @@
 
   /* ---------- UI words ---------- */
   const UI = {
-    openKicker: { bn: "শুভ বিবাহের আমন্ত্রণ", en: "Wedding Invitation" },
+    openKicker: { bn: "বৌভাত ও সংবর্ধনার আমন্ত্রণ", en: "Reception Invitation" },
     openHint:   { bn: "সিলটি স্পর্শ করে আমন্ত্রণপত্র খুলুন", en: "Tap the seal to open your invitation" },
-    heroKicker: { bn: "শুভ বিবাহ", en: "The Wedding Of" },
+    heroKicker: { bn: "বৌভাত ও সংবর্ধনা", en: "The Wedding Reception Of" },
     scroll:     { bn: "নিচে দেখুন", en: "Scroll" },
     invKicker:  { bn: "বিনীত নিবেদন", en: "With Joy" },
-    groomSide:  { bn: "বর", en: "The Groom" },
-    brideSide:  { bn: "কনে", en: "The Bride" },
+    groomSide:  { bn: "বরপক্ষ", en: "The Groom's Family" },
+    brideSide:  { bn: "কনেপক্ষ", en: "The Bride's Family" },
     evKicker:   { bn: "অনুষ্ঠানসূচি", en: "Celebrations" },
     evTitle:    { bn: "আনন্দের দিনগুলো", en: "Join Us On These Days" },
-    cdKicker:   { bn: "শুভক্ষণের অপেক্ষায়", en: "Counting Down" },
+    cdKicker:   { bn: "সংবর্ধনার অপেক্ষায়", en: "Counting Down To The Reception" },
     days:       { bn: "দিন", en: "Days" },
     hours:      { bn: "ঘণ্টা", en: "Hours" },
     minutes:    { bn: "মিনিট", en: "Minutes" },
@@ -346,7 +346,7 @@
     const guests = Math.max(1, parseInt(f.guests.value, 10) || 1);
     const lines = lang === "bn"
       ? [`আসসালামু আলাইকুম! ${tr(C.couple.shortNames)}-এর বিয়েতে উপস্থিতি নিশ্চিত করছি।`, ``, `নাম: ${name}`, `পক্ষ: ${side}`, `অনুষ্ঠান: ${evs.map((x) => tr(x.name)).join(", ")}`, `অতিথি সংখ্যা: ${num(guests)}`]
-      : [`Assalamu Alaikum! Confirming attendance for ${tr(C.couple.shortNames)}'s wedding.`, ``, `Name: ${name}`, `Guest of: ${side}`, `Events: ${evs.map((x) => tr(x.name)).join(", ")}`, `Guests: ${guests}`];
+      : [`Assalamu Alaikum! Confirming attendance for ${tr(C.couple.shortNames)}'s wedding reception.`, ``, `Name: ${name}`, `Guest of: ${side}`, `Events: ${evs.map((x) => tr(x.name)).join(", ")}`, `Guests: ${guests}`];
     const wish = f.wish.value.trim();
     if (wish) lines.push(``, (lang === "bn" ? "দোয়া: " : "Wishes: ") + wish);
     window.open(`https://wa.me/${C.rsvp.whatsapp}?text=${encodeURIComponent(lines.join("\n"))}`, "_blank", "noopener");

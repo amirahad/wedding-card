@@ -76,10 +76,10 @@ window.WEDDING = {
 
   /* ---------- Invitation text ---------- */
   invitation: {
-    title: { bn: "সাদর আমন্ত্রণ", en: "You Are Invited" },
+    title: { bn: "সংবর্ধনায় সাদর আমন্ত্রণ", en: "You Are Invited To Our Reception" },
     message: {
-      bn: "পরম করুণাময় আল্লাহ তা'আলার অশেষ রহমতে আমাদের প্রিয় সন্তানদের শুভ বিবাহ অনুষ্ঠিত হতে যাচ্ছে। জীবনের এই আনন্দঘন মুহূর্তে আপনার সপরিবারে উপস্থিতি ও আন্তরিক দোয়া আমাদের একান্ত কাম্য।",
-      en: "By the infinite grace of Almighty Allah, our beloved children are joining in marriage. We would be honoured to have you and your family with us, and to receive your heartfelt prayers on this joyous occasion."
+      bn: "পরম করুণাময় আল্লাহ তা'আলার অশেষ রহমতে আমাদের প্রিয় সন্তানদের শুভ বিবাহ সম্পন্ন হয়েছে। এই উপলক্ষে আয়োজিত বৌভাত ও সংবর্ধনা অনুষ্ঠানে আপনার সপরিবারে উপস্থিতি ও আন্তরিক দোয়া আমাদের একান্ত কাম্য।",
+      en: "By the infinite grace of Almighty Allah, our beloved children have been joined in marriage. We warmly invite you and your family to the wedding reception in their honour, and would be grateful for your presence and heartfelt prayers."
     }
   },
 
@@ -114,7 +114,7 @@ window.WEDDING = {
     {
       id: "reception",
       icon: "reception",
-      name: { bn: "বৌভাত ও সংবর্ধনা", en: "Reception" },
+      name: { bn: "বৌভাত ও সংবর্ধনা", en: "Wedding Reception" },
       date: "2026-12-27",
       time: "",
       venue: { bn: "লায়ন্স কনভেনশন সেন্টার", en: "Lions Convention Center" },
@@ -127,12 +127,12 @@ window.WEDDING = {
   /* ---------- Countdown ----------
      Which event to count down to (its id from above). If that event has
      no time, the countdown runs to the start of that day. */
-  countdownEvent: "wedding",
+  countdownEvent: "reception",
   // Which venue tab is open first in "Venues & Directions" (an event id)
   defaultVenue: "reception",
   afterWeddingMessage: {
-    bn: "আলহামদুলিল্লাহ! আমরা বিবাহবন্ধনে আবদ্ধ হয়েছি। আপনাদের দোয়ায় আমাদের রাখবেন।",
-    en: "Alhamdulillah! We are married. Please keep us in your prayers."
+    bn: "আপনার উপস্থিতির জন্য ধন্যবাদ। আপনাদের দোয়ায় আমাদের রাখবেন।",
+    en: "Thank you for celebrating with us. Please keep us in your prayers."
   },
 
   /* ---------- RSVP via WhatsApp ----------
@@ -140,7 +140,7 @@ window.WEDDING = {
      e.g. "8801712345678". Leave "" to hide the RSVP section. */
   rsvp: {
     whatsapp: "",
-    deadline: "2026-12-21"
+    deadline: "2026-12-25"
   },
 
   /* ---------- Background music ----------
