@@ -122,7 +122,7 @@
         <p class="ev-venue">${esc(tr(ev.venue))}</p>
         ${tr(ev.address) ? `<p class="ev-addr">${esc(tr(ev.address))}</p>` : ""}
         <span class="ev-spacer"></span>
-        ${ev.mapLink ? `<a class="btn" href="${esc(ev.mapLink)}" target="_blank" rel="noopener">${esc(tr(UI.directions))}</a>` : ""}
+        ${ev.mapLink ? `<a class="btn" href="${esc(ev.mapLink)}" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ${esc(tr(UI.directions))}</a>` : ""}
       </article>`;
     }).join("");
   }

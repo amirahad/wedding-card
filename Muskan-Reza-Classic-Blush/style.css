@@ -391,3 +391,13 @@ html[lang="bn"] .close-msg { font-family: "Noto Serif Bengali", serif; font-styl
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   html { scroll-behavior: auto; }
 }
+
+/* ===== Font Awesome tweaks ===== */
+.fab { gap: 4px; }
+.fab .fa-language { font-size: 1rem; }
+.fab .fab-music { font-size: .95rem; color: var(--accent); }
+.fab .eq { display: none; }
+.fab.playing .eq { display: flex; }
+.fab.playing .fab-music { display: none; }
+.btn i.fa-solid { margin-inline-end: .35em; font-size: .9em; }
+.lb-close i, .lb-nav i { font-size: 1.1rem; }

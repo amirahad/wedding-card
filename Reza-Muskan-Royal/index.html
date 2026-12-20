@@ -16,6 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Galada&family=Pinyon+Script&family=Hind+Siliguri:wght@300;400;500;600&family=Noto+Serif+Bengali:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body class="locked tpl-royal">
@@ -48,9 +49,9 @@
 
   <!-- ============ FLOATING CONTROLS ============ -->
   <div class="fab-group">
-    <button class="fab" id="langBtn" type="button" aria-label="Change language"><span id="langLabel">EN</span></button>
+    <button class="fab" id="langBtn" type="button" aria-label="Change language"><i class="fa-solid fa-language" aria-hidden="true"></i><span id="langLabel">EN</span></button>
     <button class="fab" id="musicBtn" type="button" aria-label="Play or pause music" hidden>
-      <span class="eq"><i></i><i></i><i></i><i></i></span>
+      <i class="fa-solid fa-music fab-music" aria-hidden="true"></i><span class="eq"><i></i><i></i><i></i><i></i></span>
     </button>
   </div>
 
@@ -165,7 +166,7 @@
               <h3 id="mapVenue"></h3>
               <p id="mapAddr"></p>
             </div>
-            <a id="mapLink" class="btn" target="_blank" rel="noopener"><span data-i18n="directions"></span></a>
+            <a id="mapLink" class="btn" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> <span data-i18n="directions"></span></a>
           </div>
         </div>
       </div>
@@ -202,7 +203,7 @@
             <textarea name="wish" rows="3"></textarea>
           </label>
           <p class="form-err" id="rsvpErr" hidden></p>
-          <button class="btn solid" type="submit"><span data-i18n="fSend"></span></button>
+          <button class="btn solid" type="submit"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> <span data-i18n="fSend"></span></button>
         </form>
       </div>
     </section>
@@ -226,8 +227,8 @@
         <p class="close-msg" data-text="closing.message"></p>
         <p class="close-sign" data-text="closing.signedBy"></p>
         <div class="close-actions">
-          <button class="btn ghost" id="reopenBtn" type="button"><span data-i18n="reopen"></span></button>
-          <a class="btn ghost" href="#top"><span data-i18n="backTop"></span></a>
+          <button class="btn ghost" id="reopenBtn" type="button"><i class="fa-solid fa-envelope-open-text" aria-hidden="true"></i> <span data-i18n="reopen"></span></button>
+          <a class="btn ghost" href="#top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> <span data-i18n="backTop"></span></a>
         </div>
         <p class="tiny"><span data-text="couple.shortNames"></span> · <span data-text="dateRange"></span></p>
       </div>
@@ -236,10 +237,10 @@
 
   <!-- LIGHTBOX -->
   <div class="lightbox" id="lightbox" hidden>
-    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
-    <button class="lb-nav prev" id="lbPrev" aria-label="Previous">‹</button>
+    <button class="lb-close" id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <button class="lb-nav prev" id="lbPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
     <figure><img id="lbImg" alt="" /><figcaption id="lbCap"></figcaption></figure>
-    <button class="lb-nav next" id="lbNext" aria-label="Next">›</button>
+    <button class="lb-nav next" id="lbNext" aria-label="Next"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
   </div>
 
   <div id="petals" aria-hidden="true"></div>

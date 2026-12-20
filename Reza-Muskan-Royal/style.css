@@ -498,3 +498,13 @@ html[lang="bn"] .gate .letter-names { font-family: "Galada", cursive; }
 /* gold sparkles instead of petals */
 .petal { width: 6px; height: 6px; border-radius: 50%; background: radial-gradient(circle, #FFF2C8, #D2AE62); box-shadow: 0 0 8px rgba(242,212,140,.9); }
 .petal.gold { width: 9px; height: 13px; border-radius: 80% 0 80% 0; background: radial-gradient(circle at 30% 30%, #F2C5C2, #C87F7B); box-shadow: none; }
+
+/* ===== Font Awesome tweaks ===== */
+.fab { gap: 4px; }
+.fab .fa-language { font-size: 1rem; }
+.fab .fab-music { font-size: .95rem; color: var(--accent); }
+.fab .eq { display: none; }
+.fab.playing .eq { display: flex; }
+.fab.playing .fab-music { display: none; }
+.btn i.fa-solid { margin-inline-end: .35em; font-size: .9em; }
+.lb-close i, .lb-nav i { font-size: 1.1rem; }
