@@ -39,7 +39,7 @@ window.WEDDING = {
     }
   },
 
-  dateRange: { bn: "২৩ – ২৭ ডিসেম্বর ২০২৬", en: "23 – 27 December 2026" },
+  dateRange: { bn: "২৪ – ২৭ ডিসেম্বর ২০২৬", en: "24 – 27 December 2026" },
   location:  { bn: "খুলনা, বাংলাদেশ", en: "Khulna, Bangladesh" },
 
   /* ---------- Pictures (files inside assets/images) ---------- */
@@ -90,12 +90,12 @@ window.WEDDING = {
                 (copy them from Google Maps), or a place name */
   events: [
     {
-      id: "holud",
+      id: "holud-groom",
       icon: "holud",
-      name: { bn: "গায়ে হলুদ", en: "Gaye Holud" },
-      date: "2026-12-23",
+      name: { bn: "বরের গায়ে হলুদ", en: "Groom's Gaye Holud" },
+      date: "2026-12-24",
       time: "",
-      venue: { bn: "নিজ নিজ বাসভবনে", en: "At the respective family residences" },
+      venue: { bn: "বরের বাসভবনে", en: "At the groom's residence" },
       address: { bn: "", en: "" },
       mapLink: "",
       mapSearch: ""

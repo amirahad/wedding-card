@@ -90,12 +90,12 @@ window.WEDDING = {
                 (copy them from Google Maps), or a place name */
   events: [
     {
-      id: "holud",
+      id: "holud-bride",
       icon: "holud",
-      name: { bn: "গায়ে হলুদ", en: "Gaye Holud" },
+      name: { bn: "কনের গায়ে হলুদ", en: "Bride's Gaye Holud" },
       date: "2026-12-23",
       time: "",
-      venue: { bn: "নিজ নিজ বাসভবনে", en: "At the respective family residences" },
+      venue: { bn: "কনের বাসভবনে", en: "At the bride's residence" },
       address: { bn: "", en: "" },
       mapLink: "",
       mapSearch: ""
