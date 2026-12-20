@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Muskan & Reza — Wedding Invitation</title>
+  <meta name="claude:search" content="A wedding invitation website in blush, ivory and gold that opens from a sealed envelope, in Bangla and English. Guests see the couple, a Quran verse, family details, event cards, a countdown, venue maps and a photo gallery." />
+  <meta name="description" content="Wedding invitation of Aisha Muskan & Rizvie Amir Reza · 23–27 December 2026 · Khulna" />
+  <meta name="theme-color" content="#3B1E28" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Muskan & Reza — Wedding Invitation" />
+  <meta property="og:description" content="23–27 December 2026 · Khulna, Bangladesh" />
+  <meta property="og:image" content="assets/images/illustration-garland.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%238E3B4A'/><text x='50' y='64' font-size='42' text-anchor='middle' fill='%23F3DFC1' font-family='serif'>M&amp;R</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Galada&family=Great+Vibes&family=Hind+Siliguri:wght@300;400;500;600&family=Noto+Serif+Bengali:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked tpl-classic">
+
+  <!-- ============ OPENING ENVELOPE ============ -->
+  <div id="opening" aria-live="polite">
+    <div class="op-pattern" aria-hidden="true"></div>
+    <div class="op-inner">
+      <p class="op-bismillah arabic" data-bismillah></p>
+      <p class="op-kicker" data-i18n="openKicker"></p>
+
+      <div class="envelope" id="envelope">
+        <div class="env-back"></div>
+        <div class="env-letter">
+          <span class="letter-mono" data-monogram></span>
+          <span class="letter-names display" data-text="couple.shortNames"></span>
+          <span class="letter-line"></span>
+          <span class="letter-date" data-text="dateRange"></span>
+        </div>
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+        <button class="seal" id="seal" type="button" aria-label="Open invitation">
+          <span data-monogram></span>
+        </button>
+      </div>
+
+      <h1 class="op-names display" data-text="couple.shortNames"></h1>
+      <p class="op-hint" data-i18n="openHint"></p>
+    </div>
+  </div>
+
+  <!-- ============ FLOATING CONTROLS ============ -->
+  <div class="fab-group">
+    <button class="fab" id="langBtn" type="button" aria-label="Change language"><span id="langLabel">EN</span></button>
+    <button class="fab" id="musicBtn" type="button" aria-label="Play or pause music" hidden>
+      <span class="eq"><i></i><i></i><i></i><i></i></span>
+    </button>
+  </div>
+
+  <main id="site">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-grid">
+        <figure class="arch reveal">
+          <img id="coverImg" alt="Muskan and Reza" />
+        </figure>
+        <div class="hero-text reveal">
+          <p class="kicker" data-i18n="heroKicker"></p>
+          <h2 class="hero-names display" data-text="couple.shortNames"></h2>
+          <p class="hero-full">
+            <span data-text="couple.bride.fullName"></span>
+            <span class="amp">&amp;</span>
+            <span data-text="couple.groom.fullName"></span>
+          </p>
+          <div class="divider" aria-hidden="true"></div>
+          <p class="hero-date" data-text="dateRange"></p>
+          <p class="hero-loc" data-text="location"></p>
+          <a href="#blessing" class="scroll-cue"><span data-i18n="scroll"></span><i></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLESSING -->
+    <section class="section blessing" id="blessing">
+      <div class="container narrow reveal">
+        <p class="bismillah arabic" data-bismillah></p>
+        <div id="verseBlock">
+          <p class="verse-ar arabic" id="verseAr"></p>
+          <p class="verse-tr" id="verseTr"></p>
+          <p class="verse-ref" id="verseRef"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVITATION + FAMILIES -->
+    <section class="section invitation" id="invitation">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="kicker" data-i18n="invKicker"></p>
+          <h2 class="sec-title" data-text="invitation.title"></h2>
+          <div class="divider" aria-hidden="true"></div>
+        </header>
+        <div class="inv-grid">
+          <figure class="inv-photo reveal"><img id="invImg" alt="" loading="lazy" /></figure>
+          <div class="inv-body reveal">
+            <p class="inv-msg" data-text="invitation.message"></p>
+            <div class="families">
+              <article class="family">
+                <p class="fam-side" data-i18n="brideSide"></p>
+                <h3 class="fam-name" data-text="couple.bride.fullName"></h3>
+                <p class="fam-rel" data-text="couple.bride.relation"></p>
+                <p class="fam-addr" data-text="couple.bride.address"></p>
+              </article>
+              <div class="fam-amp display">&amp;</div>
+              <article class="family">
+                <p class="fam-side" data-i18n="groomSide"></p>
+                <h3 class="fam-name" data-text="couple.groom.fullName"></h3>
+                <p class="fam-rel" data-text="couple.groom.relation"></p>
+                <p class="fam-addr" data-text="couple.groom.address"></p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="section events" id="events">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="kicker" data-i18n="evKicker"></p>
+          <h2 class="sec-title" data-i18n="evTitle"></h2>
+          <div class="divider" aria-hidden="true"></div>
+        </header>
+        <div class="ev-grid" id="eventList"></div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="section countdown" id="countdown">
+      <div class="container narrow reveal">
+        <p class="kicker" data-i18n="cdKicker"></p>
+        <h2 class="sec-title light" id="cdTitle"></h2>
+        <div class="cd-boxes" id="cdBoxes">
+          <div class="cd-box"><b id="cdD">0</b><span data-i18n="days"></span></div>
+          <div class="cd-box"><b id="cdH">0</b><span data-i18n="hours"></span></div>
+          <div class="cd-box"><b id="cdM">0</b><span data-i18n="minutes"></span></div>
+          <div class="cd-box"><b id="cdS">0</b><span data-i18n="seconds"></span></div>
+        </div>
+        <p class="cd-done" id="cdDone" hidden></p>
+      </div>
+    </section>
+
+    <!-- VENUES -->
+    <section class="section venues" id="venues">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="kicker" data-i18n="venKicker"></p>
+          <h2 class="sec-title" data-i18n="venTitle"></h2>
+          <div class="divider" aria-hidden="true"></div>
+        </header>
+        <div class="tabs reveal" id="venueTabs" role="tablist"></div>
+        <div class="map-card reveal">
+          <div class="map-frame"><iframe id="mapFrame" title="Venue map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+          <div class="map-info">
+            <div>
+              <h3 id="mapVenue"></h3>
+              <p id="mapAddr"></p>
+            </div>
+            <a id="mapLink" class="btn" target="_blank" rel="noopener"><span data-i18n="directions"></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="section rsvp" id="rsvp" hidden>
+      <div class="container narrow">
+        <header class="sec-head reveal">
+          <p class="kicker" data-i18n="rsvpKicker"></p>
+          <h2 class="sec-title" data-i18n="rsvpTitle"></h2>
+          <div class="divider" aria-hidden="true"></div>
+          <p class="rsvp-note" id="rsvpNote"></p>
+        </header>
+        <form class="rsvp-form reveal" id="rsvpForm" novalidate>
+          <label><span data-i18n="fName"></span>
+            <input type="text" name="name" required autocomplete="name" />
+          </label>
+          <fieldset>
+            <legend data-i18n="fSide"></legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="side" value="bride" checked /><span data-i18n="brideSide"></span></label>
+              <label class="chip"><input type="radio" name="side" value="groom" /><span data-i18n="groomSide"></span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend data-i18n="fEvents"></legend>
+            <div class="chips" id="rsvpEvents"></div>
+          </fieldset>
+          <label><span data-i18n="fGuests"></span>
+            <input type="number" name="guests" min="1" max="20" value="1" />
+          </label>
+          <label><span data-i18n="fWish"></span>
+            <textarea name="wish" rows="3"></textarea>
+          </label>
+          <p class="form-err" id="rsvpErr" hidden></p>
+          <button class="btn solid" type="submit"><span data-i18n="fSend"></span></button>
+        </form>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="kicker" data-i18n="galKicker"></p>
+          <h2 class="sec-title" data-i18n="galTitle"></h2>
+          <div class="divider" aria-hidden="true"></div>
+        </header>
+        <div class="masonry" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <footer class="closing">
+      <div class="container narrow reveal">
+        <div class="mono-ring"><span data-monogram></span></div>
+        <p class="close-msg" data-text="closing.message"></p>
+        <p class="close-sign" data-text="closing.signedBy"></p>
+        <div class="close-actions">
+          <button class="btn ghost" id="reopenBtn" type="button"><span data-i18n="reopen"></span></button>
+          <a class="btn ghost" href="#top"><span data-i18n="backTop"></span></a>
+        </div>
+        <p class="tiny"><span data-text="couple.shortNames"></span> · <span data-text="dateRange"></span></p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lb-nav prev" id="lbPrev" aria-label="Previous">‹</button>
+    <figure><img id="lbImg" alt="" /><figcaption id="lbCap"></figcaption></figure>
+    <button class="lb-nav next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <div id="petals" aria-hidden="true"></div>
+  <audio id="bgMusic" loop preload="none"></audio>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
